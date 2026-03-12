@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Admin · TikTok Boost</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Chakra+Petch:wght@400;500;600;700&family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="particles"></canvas>
+
+    <div class="app-wrapper" style="max-width: 500px;">
+        <div id="adminLogin" class="card glass">
+            <span class="modal-icon"><i class="fas fa-fingerprint"></i></span>
+            <h3 style="margin-bottom:20px;">Admin Access</h3>
+            <input type="password" id="adminPassword" placeholder="Enter password">
+            <button class="btn" id="adminLoginBtn">VERIFY</button>
+            <div id="adminError" class="modal-error"></div>
+        </div>
+
+        <div id="adminPanel" class="cfg-panel glass hidden">
+            <h3><i class="fas fa-sliders-h"></i> Configuration</h3>
+            <div class="cfg-sub">System parameters & integrations</div>
+            <label>API URL</label><input type="text" id="cfgA">
+            <label>API Key</label><input type="text" id="cfgB">
+            <label>Service ID</label><input type="text" id="cfgC">
+            <label>Popunder Code</label><textarea id="cfgD" rows="2"></textarea>
+            <label>Smartlink URL</label><input type="text" id="cfgE">
+            <label>Native Banner Code</label><textarea id="cfgF" rows="3"></textarea>
+            <label>Social Bar Code</label><textarea id="cfgG" rows="2"></textarea>
+            <label>Banner 728x90 Code</label><textarea id="cfgH" rows="4"></textarea>
+            <div class="cfg-actions">
+                <button class="btn btn-secondary" id="cfgSave"><i class="fas fa-save"></i> &nbsp;Save</button>
+                <button class="btn btn-ghost" id="cfgReset"><i class="fas fa-undo"></i> &nbsp;Reset</button>
+                <a href="index.html" class="btn" style="text-decoration:none;"><i class="fas fa-arrow-left"></i> &nbsp;Back to Main</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>
